@@ -1,7 +1,6 @@
 import React, { createContext, useContext, useState, ReactNode } from 'react';
 import { UITheme } from '../types/sdui.types';
 
-// Default fallback theme values
 const defaultTheme: UITheme = {
     primary: '#FF9933',
     background: '#FFFFFF',
@@ -16,7 +15,6 @@ interface ThemeProviderProps {
 }
 
 export const ThemeProvider = ({ children, theme }: ThemeProviderProps) => {
-    // Use the injected theme from server, falling back to default theme if unavailable
     const activeTheme = theme || defaultTheme
 
     return (
@@ -26,5 +24,4 @@ export const ThemeProvider = ({ children, theme }: ThemeProviderProps) => {
     );
 };
 
-// Custom Hook to easily retrieve colors inside custom widgets
 export const useAppTheme = () => useContext(ThemeContext);

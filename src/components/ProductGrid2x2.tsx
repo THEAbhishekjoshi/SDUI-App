@@ -9,7 +9,6 @@ interface ProductGridProps {
 }
 
 export const ProductGrid2x2 = React.memo(({ title, items }: ProductGridProps) => {
-    // Grab only the first 4 elements to preserve grid boundaries
     const gridItems = items.slice(0, 4);
 
     return (

@@ -47,11 +47,10 @@ export interface ProductGridProps extends BaseComponentProps {
     type: 'PRODUCT_GRID_2X2';
     props: {
         title: string;
-        items: ProductItem[]; // Should ideally handle exactly 4 elements
+        items: ProductItem[];
     };
 }
 
-// Union representation of all valid schema blocks
 export type SDUIComponent = BannerHeroProps | DynamicCollectionProps | ProductGridProps | { id: string; type: string; props: any };
 
 export interface LiveCampaign {
