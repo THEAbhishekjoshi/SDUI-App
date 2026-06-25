@@ -1,0 +1,102 @@
+{
+    "theme": {
+        "primary": "#FF9933",
+        "background": "#FFF5E6",
+        "text": "#333333"
+    },
+    "campaign": {
+        "id": "BACK_TO_SCHOOL",
+        "overlayType": "FULL_SCREEN_OVERLAY",
+        "animationUrl": "https://assets.example.com/paper_airplanes.json"
+    },
+    "components": [
+        {
+            "id": "banner_hero_1",
+            "type": "BANNER_HERO",
+            "props": {
+                "imageUrl": "https://picsum.photos/800/400",
+                "title": "Welcome to Kiddo!",
+                "action": {
+                    "type": "DEEP_LINK",
+                    "payload": {
+                        "url": "/campaign/welcome"
+                    }
+                }
+            }
+        },
+        {
+            "id": "unsupported_widget_1",
+            "type": "NEW_EXPERIMENTAL_WIDGET",
+            "props": {
+                "text": "This should not crash the app"
+            }
+        },
+        {
+            "id": "dynamic_collection_1",
+            "type": "DYNAMIC_COLLECTION",
+            "props": {
+                "title": "Summer Essentials Under ₹99",
+                "items": [
+                    {
+                        "id": "prod_1",
+                        "name": "Baby Wet Wipes",
+                        "price": 89,
+                        "imageUrl": "https://picsum.photos/200/200?random=1",
+                        "action": { "type": "ADD_TO_CART", "payload": { "id": "prod_1" } }
+                    },
+                    {
+                        "id": "prod_2",
+                        "name": "Organic Baby Soap",
+                        "price": 95,
+                        "imageUrl": "https://picsum.photos/200/200?random=2",
+                        "action": { "type": "ADD_TO_CART", "payload": { "id": "prod_2" } }
+                    },
+                    {
+                        "id": "prod_3",
+                        "name": "Cotton Bibs Set",
+                        "price": 99,
+                        "imageUrl": "https://picsum.photos/200/200?random=3",
+                        "action": { "type": "ADD_TO_CART", "payload": { "id": "prod_3" } }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "product_grid_1",
+            "type": "PRODUCT_GRID_2X2",
+            "props": {
+                "title": "Popular Products",
+                "items": [
+                    {
+                        "id": "prod_4",
+                        "name": "Toddler Feeding Spoon",
+                        "price": 120,
+                        "imageUrl": "https://picsum.photos/200/200?random=4",
+                        "action": { "type": "ADD_TO_CART", "payload": { "id": "prod_4" } }
+                    },
+                    {
+                        "id": "prod_5",
+                        "name": "Sipper Bottle",
+                        "price": 150,
+                        "imageUrl": "https://picsum.photos/200/200?random=5",
+                        "action": { "type": "ADD_TO_CART", "payload": { "id": "prod_5" } }
+                    },
+                    {
+                        "id": "prod_6",
+                        "name": "Anti-Slip Socks",
+                        "price": 180,
+                        "imageUrl": "https://picsum.photos/200/200?random=6",
+                        "action": { "type": "ADD_TO_CART", "payload": { "id": "prod_6" } }
+                    },
+                    {
+                        "id": "prod_7",
+                        "name": "Baby Comb Set",
+                        "price": 110,
+                        "imageUrl": "https://picsum.photos/200/200?random=7",
+                        "action": { "type": "ADD_TO_CART", "payload": { "id": "prod_7" } }
+                    }
+                ]
+            }
+        }
+    ]
+}
